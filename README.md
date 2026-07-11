@@ -46,7 +46,7 @@ An exploratory data analysis (EDA) of the IPL 2022 season, covering match result
 
 1. Clone the repo:
    ```bash
-   git clone https://github.com/Akshaybagde12/ipl-2022-capstone-project.git
+   git clone https://github.com/Akshaybagde12/ipl_2022_capstone_project.git
    cd ipl-2022-capstone-project
    ```
 2. Install dependencies:
